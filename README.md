@@ -1,4 +1,20 @@
+<div align="center">
+
 # ED Cat (ED Buddy)
+
+**Engineering Drawing, step by step: animated pencil-and-compass lessons, a cat tutor and print-ready A1/A3 sheets.**
+
+[![Live](https://img.shields.io/badge/live-edrawing.me-FF6B35?logo=vercel&logoColor=white)](https://www.edrawing.me)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)](https://nextjs.org)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev)
+[![Clerk](https://img.shields.io/badge/Auth-Clerk-6C47FF?logo=clerk&logoColor=white)](https://clerk.com)
+[![Supabase](https://img.shields.io/badge/DB-Supabase-3FCF8E?logo=supabase&logoColor=white)](https://supabase.com)
+[![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?logo=pwa&logoColor=white)](#)
+[![CI](https://github.com/chilkotiKartik/billu-ed/actions/workflows/ci.yml/badge.svg)](https://github.com/chilkotiKartik/billu-ed/actions/workflows/ci.yml)
+
+</div>
+
+---
 
 Step-by-step Engineering Drawing helper for students: an installable phone web app (PWA) with animated pencil-and-compass lessons, a cat tutor, practice, XP and badges. Covers Sheets 1 to 3 (types of lines, points, projection of lines) in first angle, plus a generic line solver. Sheets are laid out on A1/A3 and download as PDF.
 
